@@ -37,5 +37,9 @@
 *.out
 *.app
 
+# build
+build/
+.cache/
+
 # debug information files
 *.dwo
